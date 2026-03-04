@@ -1,0 +1,10 @@
+target/
+.mvn/
+mvnw
+mvnw.cmd
+.env
+imported-files/
+*.log
+.vscode/
+.idea/
+*.iml
